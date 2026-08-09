@@ -63,3 +63,12 @@ Q: Right align?                A: f"{val:>10}"
 Q: Center?                     A: f"{val:^10}"
 Q: Zero pad?                   A: f"{val:010}"
 """
+
+"""
+FORMAT SPECIFIERS — WATCH OUT
+- :.2f works on floats only. Passing a string will raise TypeError.
+- :, adds comma but no decimal control — combine as :,.2f for both.
+- Width specifier pads, never truncates. f"{val:3}" on 12345 → "12345".
+- Zero-padding :010 only makes sense with numbers, not strings.
+- Alignment (<, >, ^) needs a width value to have any effect.
+"""

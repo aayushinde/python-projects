@@ -64,3 +64,13 @@ Q: Break into a list?          A: .split(sep)
 Q: Merge a list into string?   A: sep.join(list)
 Q: Check start or end?         A: .startswith(), .endswith()
 """
+
+"""
+STRING METHODS — WATCH OUT
+- .find() returns -1 if not found, NOT an error. Check for it.
+- .replace() replaces ALL occurrences, not just the first.
+- .split() with no argument splits on any whitespace.
+- .strip() only touches edges, not middle spaces.
+- .join() needs a string as separator: ",".join(list), not list.join()
+- Strings are immutable — methods return new strings, originals unchanged.
+"""

@@ -63,3 +63,13 @@ Q: Reverse the string?         A: s[::-1]
 Q: Total length?               A: len(s)
 Q: Last valid index?           A: len(s)-1  (not len(s))
 """
+
+"""
+INDEXING — WATCH OUT
+- Indexing starts at 0, not 1. s[1] is the SECOND character.
+- s[len(s)] → IndexError. Last valid index is len(s)-1.
+- s[-1] is the last character, s[-2] is second to last.
+- Slicing s[a:b] never includes index b.
+- s[::] returns a full copy. s[::-1] reverses it.
+- Out-of-range slices don't error — they just return what's available.
+"""
