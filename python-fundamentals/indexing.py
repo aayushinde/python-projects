@@ -37,3 +37,18 @@ Want every 2nd char? s[::2]
 Want it reversed? s[::-1]
 Knock on s[len(s)]? Python throws IndexError. Don't do it.
 """
+
+"""
+INDEXING — CHEATSHEET
+┌──────────────┬─────────────────────────────────┐
+│ Syntax       │ Meaning                         │
+├──────────────┼─────────────────────────────────┤
+│ s[0]         │ First character                 │
+│ s[-1]        │ Last character                  │
+│ s[a:b]       │ Slice a to b (b excluded)       │
+│ s[::2]       │ Every 2nd character             │
+│ s[::-1]      │ Reversed string                 │
+│ len(s)       │ Total length                    │
+│ s[len(s)]    │ IndexError — never do this      │
+└──────────────┴─────────────────────────────────┘
+"""

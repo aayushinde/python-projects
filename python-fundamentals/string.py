@@ -36,4 +36,18 @@ You want to count occurrences → .count(sub)
 You want to check edges → .startswith(), .endswith()
 """
 
-
+"""
+STRING METHODS — CHEATSHEET
+┌─────────────────────────────┬──────────────────────────────┐
+│ Method                      │ What it does                 │
+├─────────────────────────────┼──────────────────────────────┤
+│ .upper() / .lower()         │ Change case                  │
+│ .strip()                    │ Remove edge whitespace       │
+│ .replace(old, new)          │ Swap substrings              │
+│ .find(sub)                  │ Index of match or -1         │
+│ .count(sub)                 │ Count occurrences            │
+│ .split(sep)                 │ String → list                │
+│ sep.join(list)              │ List → string                │
+│ .startswith()/.endswith()   │ Check prefix/suffix          │
+└─────────────────────────────┴──────────────────────────────┘
+"""

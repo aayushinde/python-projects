@@ -35,3 +35,19 @@ Give it space → :10 (width 10)
 Push it left → :<10, right → :>10, center → :^10
 Fill gaps with zero → :010
 """
+
+"""
+FORMAT SPECIFIERS — CHEATSHEET
+┌──────────────┬─────────────────────────────────┐
+│ Specifier    │ Output                          │
+├──────────────┼─────────────────────────────────┤
+│ :.2f         │ 2 decimal places                │
+│ :,           │ Thousands separator             │
+│ :,.2f        │ Comma + 2 decimals              │
+│ :10          │ Width 10 (right-aligned)        │
+│ :<10         │ Width 10, left-aligned          │
+│ :>10         │ Width 10, right-aligned         │
+│ :^10         │ Width 10, centered              │
+│ :010         │ Width 10, zero-padded           │
+└──────────────┴─────────────────────────────────┘
+"""
