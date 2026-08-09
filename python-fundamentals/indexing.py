@@ -52,3 +52,14 @@ INDEXING — CHEATSHEET
 │ s[len(s)]    │ IndexError — never do this      │
 └──────────────┴─────────────────────────────────┘
 """
+
+"""
+INDEXING — Q&A
+Q: First character?            A: s[0]
+Q: Last character?             A: s[-1]
+Q: Substring from a to b?      A: s[a:b]  (b not included)
+Q: Every 2nd character?        A: s[::2]
+Q: Reverse the string?         A: s[::-1]
+Q: Total length?               A: len(s)
+Q: Last valid index?           A: len(s)-1  (not len(s))
+"""

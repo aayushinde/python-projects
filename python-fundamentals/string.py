@@ -51,3 +51,16 @@ STRING METHODS — CHEATSHEET
 │ .startswith()/.endswith()   │ Check prefix/suffix          │
 └─────────────────────────────┴──────────────────────────────┘
 """
+
+"""
+STRING METHODS — Q&A
+Q: Make it uppercase?          A: .upper()
+Q: Make it lowercase?          A: .lower()
+Q: Remove extra spaces?        A: .strip()
+Q: Swap a word?                A: .replace(old, new)
+Q: Where is this substring?    A: .find(sub) → index or -1
+Q: How many times does it appear? A: .count(sub)
+Q: Break into a list?          A: .split(sep)
+Q: Merge a list into string?   A: sep.join(list)
+Q: Check start or end?         A: .startswith(), .endswith()
+"""

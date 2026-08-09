@@ -51,3 +51,15 @@ FORMAT SPECIFIERS — CHEATSHEET
 │ :010         │ Width 10, zero-padded           │
 └──────────────┴─────────────────────────────────┘
 """
+
+"""
+FORMAT SPECIFIERS — Q&A
+Q: 2 decimal places?           A: f"{val:.2f}"
+Q: Add comma separator?        A: f"{val:,}"
+Q: Both?                       A: f"{val:,.2f}"
+Q: Fixed width?                A: f"{val:10}"
+Q: Left align?                 A: f"{val:<10}"
+Q: Right align?                A: f"{val:>10}"
+Q: Center?                     A: f"{val:^10}"
+Q: Zero pad?                   A: f"{val:010}"
+"""
