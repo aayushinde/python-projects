@@ -22,3 +22,18 @@ STRING METHODS QUICK REFERENCE
 .join(iterable)           → join list into string with separator
 .startswith() / .endswith() → boolean prefix/suffix check
 """
+
+
+"""
+STRING METHODS — THE STORY
+You have a string. You want to clean it → .strip()
+You want it loud → .upper(), quiet → .lower()
+You want to find something → .find() returns index, -1 if missing
+You want to swap words → .replace(old, new)
+You want to break it apart → .split(sep)
+You want to stitch a list back → sep.join(list)
+You want to count occurrences → .count(sub)
+You want to check edges → .startswith(), .endswith()
+"""
+
+

@@ -27,3 +27,13 @@ s[a:b:step]→ slice with step
 len(s)     → total length; valid indices are 0 to len(s)-1
 NOTE: s[len(s)] raises IndexError — last valid index is len(s)-1
 """
+
+"""
+INDEXING — THE STORY
+Every character has an address. First one lives at 0.
+Last one lives at -1, or len(s)-1.
+Want a range? s[a:b] — from a, stop before b.
+Want every 2nd char? s[::2]
+Want it reversed? s[::-1]
+Knock on s[len(s)]? Python throws IndexError. Don't do it.
+"""

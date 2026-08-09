@@ -24,3 +24,14 @@ f"{val:^10}"      → width 10, center-aligned
 f"{val:010}"      → width 10, zero-padded
 f"{val:,.2f}"     → thousands separator + 2 decimal places
 """
+
+"""
+FORMAT SPECIFIERS — THE STORY
+You have a number. You want it neat.
+2 decimal places → :.2f
+Thousands comma → :,
+Both together → :,.2f
+Give it space → :10 (width 10)
+Push it left → :<10, right → :>10, center → :^10
+Fill gaps with zero → :010
+"""
