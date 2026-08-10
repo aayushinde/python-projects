@@ -72,3 +72,5 @@ FORMAT SPECIFIERS — WATCH OUT
 - Zero-padding :010 only makes sense with numbers, not strings.
 - Alignment (<, >, ^) needs a width value to have any effect.
 """
+
+"""GOOD TO GO"""
