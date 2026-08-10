@@ -74,4 +74,5 @@ INDEXING — WATCH OUT
 - Out-of-range slices don't error — they just return what's available.
 """
 
-"""GOOD TO GO"""
+"""GOOD TO GO
+all set for leetcode"""
